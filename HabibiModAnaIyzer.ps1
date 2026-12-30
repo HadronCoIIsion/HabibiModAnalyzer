@@ -1902,9 +1902,7 @@ try {
         }
         catch {
             try {
-                $Start = [
-                    Management.ManagementDateTimeConverter
-                ]::ToDateTime($Main.CreationDate)
+                $Start = [Management.ManagementDateTimeConverter]::ToDateTime($Main.CreationDate)
             }
             catch {
                 $Start = Get-Date
@@ -4442,9 +4440,7 @@ function Read-IdentityFile {
                         $Decrypted = Unprotect-Dpapi $Blob
 
                         if ($Decrypted) {
-                            $Plain = [
-                                Text.Encoding
-                            ]::UTF8.GetString($Decrypted)
+                            $Plain = [Text.Encoding]::UTF8.GetString($Decrypted)
                         }
                     }
                 }
@@ -4726,9 +4722,8 @@ function Invoke-DiscordApi {
             $Code = 0
 
             try {
-                $Code = [
-                    int
-                ]$_.Exception.Response.StatusCode
+                $Code = [int]$_.Exception.Response.StatusCode
+
             }
             catch {}
 
